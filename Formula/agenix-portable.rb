@@ -1,8 +1,8 @@
 class AgenixPortable < Formula
   desc "Standalone, Nix-independent agenix CLI"
   homepage "https://github.com/lucianweber/agenix-portable"
-  url "https://github.com/lucianweber/agenix-portable/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "b214643eb2fdcd611c0439a8c17bfff1ede824ced1a276345b0493adda98105f"
+  url "https://github.com/lucianweber/agenix-portable/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "b8ca9e419f4dccebf4d9447ceb7d41bafc05fc9cc83ff354af44da03f2357bf3"
   license "BSD-3-Clause"
 
   depends_on "go" => :build
